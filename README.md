@@ -1,5 +1,13 @@
 欢迎大家为柠萌音乐歌曲资源库贡献歌曲🥳👉
 资源库地址：https://github.com/qiuyue123-star/ningmengyinyuegequshichang
+歌曲扩展包的结构：
+歌曲扩展包.zip
+├── manifest.json          # 歌曲清单（2.6 KB 级，唯一索引文件）
+└── song/                  # 单曲资源文件夹（folder 字段指向它）
+    ├── song.mp3           # 音频
+    ├── cover.jpg          # 封面
+    └── lyrics.lrc         # 歌词
+    
 柠萌音乐一款本地优先的轻量音乐播放器 —— 曲库以「歌曲扩展包」形式导入，歌词逐字高亮，播放全程不联网、不上传。
 
 **详细介绍**
